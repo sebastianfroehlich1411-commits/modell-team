@@ -1,0 +1,7 @@
+{
+  "name": "modell-team",
+  "version": "1.0.0",
+  "description": "Verteilt größere Aufgaben auf mehrere Claude-Modelle: Das Hauptmodell plant und prüft, Sonnet setzt um, Haiku erledigt Fleißarbeit.",
+  "author": { "name": "perogames" },
+  "keywords": ["subagents", "delegation", "sonnet", "haiku", "german"]
+}

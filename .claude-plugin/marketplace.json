@@ -1,0 +1,12 @@
+{
+  "name": "modell-team",
+  "owner": { "name": "perogames" },
+  "metadata": { "description": "Skill zum Aufteilen größerer Aufgaben auf mehrere Claude-Modelle" },
+  "plugins": [
+    {
+      "name": "modell-team",
+      "source": "./",
+      "description": "Das Hauptmodell plant und prüft, Sonnet setzt um, Haiku erledigt Fleißarbeit."
+    }
+  ]
+}
